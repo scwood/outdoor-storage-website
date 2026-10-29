@@ -1045,14 +1045,14 @@
             <div class="location-actions">
               <!-- TODO: replace with the Highlands Ranch reservation URL; site root is a stand-in -->
               <a
-                href="https://outdoorstoragesantafe.storageunitsoftware.com/"
+                href="https://www.uhaul.com/Locations/Self-Storage-near-Littleton-CO-80125/1039780/"
                 target="_blank"
                 class="btn-primary"
                 >Reserve a Unit</a
               >
               <!-- TODO: replace with the Highlands Ranch payment URL; site root is a stand-in -->
               <a
-                href="https://outdoorstoragesantafe.storageunitsoftware.com/"
+                href="https://storageaffiliatepayments.com/?locationId=ccbec9e3-6c66-4627-8245-cfa885b99561"
                 target="_blank"
                 class="btn-secondary"
                 >Pay Online</a
