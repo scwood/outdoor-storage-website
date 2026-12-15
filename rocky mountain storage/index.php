@@ -768,10 +768,10 @@
         <li><a href="#contact">Contact</a></li>
         <li>
           <a
-            href="https://storageaffiliatepayments.com/?locationId=52bf4b8a-74cb-489d-a25d-ac22879a755c"
+            href="https://www.uhaul.com/Auth/OrderLookUp/"
             target="_blank"
             class="nav-pay"
-            >Pay Online</a
+            >Login</a
           >
         </li>
         <li>
@@ -1168,8 +1168,7 @@
             <summary>What are your access hours?</summary>
             <div class="faq-body">
               Our facility is accessible from 6am-10pm, 7 days a week with your
-              personal gate code. The office is open Monday–Friday 8:30am-6pm,
-              Saturday 9am-5pm.
+              personal gate code. The office is open Monday–Saturday 8:30am-5pm.
             </div>
           </details>
           <details>
@@ -1344,7 +1343,7 @@
               </div>
               <div>
                 <strong>Office Hours</strong
-                ><span>Mon–Fri 8:30am-6pm · Sat 9am–5pm</span>
+                ><span>Mon–Sat 8:30am-5pm</span>
               </div>
             </div>
             <div class="contact-map">
